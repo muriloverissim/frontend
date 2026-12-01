@@ -1,6 +1,5 @@
 // Após publicar o backend, coloque a URL dele aqui, sem barra no final.
-const API_URL='http://localhost:3000';
-const $=id=>document.getElementById(id);
+const API_URL='https://backend-ten-gamma-hu1qs3skih.vercel.app';const $=id=>document.getElementById(id);
 let musicas=[],editando=null;
 const aviso=(texto)=>{$('status').textContent=texto};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
